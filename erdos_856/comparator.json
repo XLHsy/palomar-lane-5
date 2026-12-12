@@ -2,9 +2,12 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Erdos1111.erdos_1111.variants.el_zahar_erdos"
+    "Erdos856.erdos_856.variants.erdos_upper"
   ],
-  "definition_names": [],
+  "definition_names": [
+    "Erdos856.HasEqualLcmTuple",
+    "Erdos856.f"
+  ],
   "permitted_axioms": [
     "propext",
     "Quot.sound",
